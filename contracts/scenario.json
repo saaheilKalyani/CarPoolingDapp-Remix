@@ -1,0 +1,40 @@
+{
+  "accounts": {
+    "account{0}": "0x9c5E7dAD2E08598A2CAD40F8bED1bB6dCa306e05"
+  },
+  "linkReferences": {},
+  "transactions": [
+    {
+      "timestamp": 1757248126794,
+      "record": {
+        "value": "0",
+        "inputs": "()",
+        "parameters": [],
+        "name": "",
+        "type": "constructor",
+        "abi": "0xd157b7477bf1e2046662141bb3d1ca91476b8f566cdf9d5bb8dbed4bfdcc7d77",
+        "contractName": "Test",
+        "bytecode": "6080604052602a5f553480156012575f5ffd5b5060ac80601e5f395ff3fe6080604052348015600e575f5ffd5b50600436106026575f3560e01c80633fa4f24514602a575b5f5ffd5b60306044565b604051603b9190605f565b60405180910390f35b5f5481565b5f819050919050565b6059816049565b82525050565b5f60208201905060705f8301846052565b9291505056fea2646970667358221220ffc2333b9c42948aa1894923d9e95dd0b3ce3fd65de3772c5375e63103e2f54364736f6c634300081e0033",
+        "linkReferences": {},
+        "from": "account{0}"
+      }
+    }
+  ],
+  "abis": {
+    "0xd157b7477bf1e2046662141bb3d1ca91476b8f566cdf9d5bb8dbed4bfdcc7d77": [
+      {
+        "inputs": [],
+        "name": "value",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      }
+    ]
+  }
+}
